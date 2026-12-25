@@ -1,0 +1,10 @@
+{
+  "lastReviewed": "2026-12-25",
+  "topics": [
+    { "id": "ai-engineering", "title": "AI engineering" },
+    { "id": "devops-kubernetes", "title": "DevOps & Kubernetes" },
+    { "id": "azure-aws", "title": "Azure & AWS" },
+    { "id": "full-stack", "title": "Full stack" }
+  ],
+  "resources": []
+}

@@ -1,0 +1,34 @@
+name: Suggest a resource
+description: Share a course, book, doc, repo, article or tool that helped you
+title: "Suggest: "
+body:
+  - type: input
+    id: link
+    attributes:
+      label: Link
+      placeholder: https://
+    validations:
+      required: true
+  - type: dropdown
+    id: topic
+    attributes:
+      label: Topic
+      options:
+        - AI engineering
+        - DevOps & Kubernetes
+        - Azure & AWS
+        - Full stack
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why did it help you?
+    validations:
+      required: true
+  - type: checkboxes
+    id: disclosure
+    attributes:
+      label: Disclosure
+      options:
+        - label: I made this resource or have a stake in it
