@@ -6,11 +6,11 @@ out-of-scope temptation (scope-guard) also lands here until it becomes a real RO
 ## Open
 ```
 (id | opened | feature | description | what would unblock it)
-B001 | 2026-12-30 | F005 | `.harness/AGENTS.md` lines 3-4 call `resources.json` the only source; `guides/` is one too | a `chore/harness-*` branch
+--- none ---
 ```
 
 ## Resolved
 ```
 (id | resolved | how)
---- none ---
+B001 | 2026-12-30 | the top of `.harness/AGENTS.md` names `guides/` as a source
 ```
