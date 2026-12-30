@@ -5,13 +5,13 @@
 
 ## Where we are
 - **Phase**: Phase 02 — First picks
-- **Active feature**: F006 — Topics for AI, DevOps and learning (IN REVIEW)
-- **Overall progress**: 4 / 6 features COMPLETE (67%), all of them adopted, not built under the loop
+- **Active feature**: F004 — Add the first picks (NOT STARTED)
+- **Overall progress**: 5 / 6 features COMPLETE (83%), all of them adopted, not built under the loop
 
 ## Last verified
 - **Date**: 2026-12-30
 - **Checks**: Test (full suite) ok; every other row skipped (n/a). `--links` ok
-- **Git**: branch `main`
+- **Git**: branch `main`, commit `381e2cd`
 
 ## Open blockers
 None.

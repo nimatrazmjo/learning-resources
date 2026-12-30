@@ -20,6 +20,16 @@ Notes: <anything the next agent should know>
 
 <!-- entries go below, newest first -->
 
+## 2026-12-30 — F006 Topics for AI, DevOps and learning — COMPLETE
+PR: #4, merged as `381e2cd`   CI: green
+Evidence:
+  - `sh .harness/scripts/verify.sh` -> Test (full suite) ok; other rows n/a
+  - `validate()` names the topic and the field when id, title or scope is missing; `render()` lists a topic easiest first
+  - nimat.dev works with the old and the new file, with and without picks (Checker)
+Evaluator: acceptance=5 correctness=5 boundaries=5 modularity=5 evidence=3 simplicity=5 => avg 4.7, PASS
+Proof: F006 PASS
+Notes: a topic that isn't an object fails with a traceback, not a message.
+
 ## 2026-12-30 — F005 Step-by-step guides — COMPLETE
 PR: #2, merged as `f404d86`   CI: green
 Evidence:

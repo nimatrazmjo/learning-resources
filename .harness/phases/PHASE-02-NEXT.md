@@ -24,14 +24,14 @@
 - [x] `resources.json` keeps its shape.
 
 ## F006 — Topics for AI, DevOps and learning
-**Status**: IN REVIEW
+**Status**: COMPLETE
 **Depends on**: F001
 
 ### Acceptance criteria
-- [ ] The topics are AI engineering, DevOps and cloud, and How to learn, each with a one-line `scope`.
-- [ ] `--check` fails on a topic without id, title or scope.
-- [ ] The README shows the scope and lists each topic easiest first. The issue form offers the same topics.
-- [ ] nimat.dev keeps working before and after the merge: it ignores the new field until its F010.
+- [x] The topics are AI engineering, DevOps and cloud, and How to learn, each with a one-line `scope`.
+- [x] `--check` fails on a topic without id, title or scope.
+- [x] The README shows the scope and lists each topic easiest first. The issue form offers the same topics.
+- [x] nimat.dev keeps working before and after the merge: it ignores the new field until its F010.
 
 ## Phase completion criteria
 Every feature above is `COMPLETE` with evidence, and `sh .harness/scripts/verify.sh` is green.
