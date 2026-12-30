@@ -4,7 +4,7 @@ All features across all phases, with permanent ids and status. This is the sourc
 for **scope**. Statuses: `NOT STARTED` · `IN PROGRESS` · `BLOCKED` · `IN REVIEW` ·
 `COMPLETE` · `DEPRECATED`.
 
-**Progress**: 3 / 5 COMPLETE (60%)
+**Progress**: 4 / 5 COMPLETE (80%)
 
 **`deps:`** lists the features that must be `COMPLETE` **and merged to `main`** first, not merely passed on a
 branch. A later phase starts only when the completion criteria of the current one pass.
@@ -15,8 +15,8 @@ branch. A later phase starts only when the completion criteria of the current on
 - [x] **F003** — Suggest-a-resource issue form — `deps: none` — `COMPLETE`
 
 ## Phase 02 — First picks
-- [ ] **F005** — Step-by-step guides, for harness-bootstrap and agent-skills-kit — `deps: F001` — `IN REVIEW`
+- [x] **F005** — Step-by-step guides, for harness-bootstrap and agent-skills-kit — `deps: F001` — `COMPLETE`
 - [ ] **F004** — Add the first picks — `deps: F001` — `NOT STARTED`
 
 ## Build order
-F005 → F004
+F004

@@ -1,7 +1,7 @@
 # AGENTS.md — Operating Contract (canonical, vendor-neutral)
 
-Nimat's public, curated list of learning resources, with a note on why each one helped. `resources.json`
-is the only source: `README.md` is generated from it, and nimat.dev/resources reads it live from `main`.
+Nimat's public list of learning resources (`resources.json`) and step-by-step guides (`guides/`).
+`README.md` is generated from both, and nimat.dev/resources reads both live from `main`.
 **Stack**: JSON data + one Python 3 script, standard library only; GitHub Actions. No package manager.
 
 The one contract for every agent and every task in this repo; root tool files only point here. If
