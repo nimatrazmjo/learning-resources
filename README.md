@@ -10,6 +10,13 @@ Know a good one? [Suggest a resource](https://github.com/nimatrazmjo/learning-re
 
 I'm choosing the first picks now.
 
+## My guides
+
+Step-by-step guides to tools I built, with one example you can follow along.
+
+- [**Set up a build harness for your coding agent**](guides/harness-bootstrap/README.md) ([on nimat.dev](https://nimat.dev/resources/guides/harness-bootstrap))<br>Add harness-bootstrap to an existing repo, build one feature with an independent check, and see what it costs.
+- [**Give your coding agent skills and guardrails**](guides/agent-skills-kit/README.md) ([on nimat.dev](https://nimat.dev/resources/guides/agent-skills-kit))<br>Install a few skills from agent-skills-kit, see one load during a task, and watch a guardrail stop a risky command.
+
 ---
 
-Generated from `resources.json`. Edit that file, then run `python3 scripts/build_readme.py`.
+Generated from `resources.json` and `guides/index.json`. Edit those files, then run `python3 scripts/build_readme.py`.

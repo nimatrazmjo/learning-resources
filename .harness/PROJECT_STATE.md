@@ -5,16 +5,17 @@
 
 ## Where we are
 - **Phase**: Phase 02 — First picks
-- **Active feature**: F004 — Add the first picks (NOT STARTED)
-- **Overall progress**: 3 / 4 features COMPLETE (75%), all of them adopted, not built under the loop
+- **Active feature**: F005 — Step-by-step guides (IN REVIEW)
+- **Overall progress**: 3 / 5 features COMPLETE (60%), all of them adopted, not built under the loop
 
 ## Last verified
 - **Date**: 2026-12-30
-- **Checks**: Test (full suite) ok; every other row skipped (n/a)
-- **Git**: branch `chore/harness-adopt`, on top of `5ac60ba`
+- **Checks**: Test (full suite) ok; every other row skipped (n/a). `--links` ok
+- **Git**: branch `feat/F005`
 
 ## Open blockers
 None.
 
 ## Notes for the next agent
-A push to `main` is a release: nimat.dev reads `resources.json` from there within the hour.
+- A push to `main` is a release: nimat.dev reads `resources.json` and `guides/` from there within the hour.
+- Screenshots must be 1600x1000 PNG from a real run. The guides name the version they were tested with.

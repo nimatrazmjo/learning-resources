@@ -1,0 +1,18 @@
+{
+  "guides": [
+    {
+      "slug": "harness-bootstrap",
+      "title": "Set up a build harness for your coding agent",
+      "description": "Add harness-bootstrap to an existing repo, build one feature with an independent check, and see what it costs.",
+      "repo": "https://github.com/nimatrazmjo/harness-bootstrap",
+      "updated": "2026-12-30"
+    },
+    {
+      "slug": "agent-skills-kit",
+      "title": "Give your coding agent skills and guardrails",
+      "description": "Install a few skills from agent-skills-kit, see one load during a task, and watch a guardrail stop a risky command.",
+      "repo": "https://github.com/nimatrazmjo/agent-skills-kit",
+      "updated": "2026-12-30"
+    }
+  ]
+}

@@ -8,6 +8,7 @@ until the previous phase's completion criteria pass.
 ## Current phase: Phase 02 — First picks
 
 ### In scope (current phase only)
+- F005 — Step-by-step guides (cross-repo: nimat.dev F008 renders them)
 - F004 — Add the first picks
 
 ### Off-limits until their phase (do NOT build now)
