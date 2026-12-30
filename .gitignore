@@ -1,2 +1,6 @@
 __pycache__/
 .DS_Store
+
+# claude code, local only
+.claude/settings.local.json
+.claude/worktrees/
