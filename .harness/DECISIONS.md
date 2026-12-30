@@ -9,3 +9,5 @@ DEC-00N (<YYYY-MM-DD>): <decision, stated plainly>. — <why> [ADR-XXXX if appli
 ```
 
 <!-- decisions go below -->
+DEC-001 (2026-12-30): Guides live in `guides/` with their own `index.json`, not in `resources.json`. — One bad row in `resources.json` makes nimat.dev reject the whole file.
+DEC-002 (2026-12-30): F005 goes before F004. — Nimat's decision.

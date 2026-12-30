@@ -27,7 +27,7 @@ Typecheck to seconds: they run while you work.
 | Lint | n/a |
 | Fix lint | n/a |
 | Test (one file) | n/a (one check) |
-| Test (full suite) | `python3 scripts/build_readme.py --check` (validates the data; fails if README.md is stale) |
+| Test (full suite) | `python3 scripts/build_readme.py --check && npm test --prefix guides/examples/shop` (needs Node.js 22.18+; validates the data; fails if README.md is stale) |
 | Check boundaries | n/a (one script, nothing to separate) |
 | E2E | n/a (dead links: `python3 scripts/build_readme.py --links`; needs network, runs weekly in CI) |
 | Verify baseline | `sh .harness/scripts/verify.sh` |
