@@ -11,17 +11,17 @@
 - [ ] `lastReviewed` is the date of the review.
 
 ## F005 — Step-by-step guides
-**Status**: IN REVIEW
+**Status**: COMPLETE
 **Depends on**: F001
 
 ### Acceptance criteria
-- [ ] `guides/<slug>/README.md` for harness-bootstrap and agent-skills-kit, listed in `guides/index.json`.
-- [ ] Each guide follows one example (`guides/examples/shop`), whose tests pass.
-- [ ] Commands, output and screenshots come from a real run. No personal data in a screenshot.
-- [ ] The harness guide states the cost and the result of the eval.
-- [ ] `--check` fails on a missing guide, bad slug, bad date, broken relative link, missing alt text or
+- [x] `guides/<slug>/README.md` for harness-bootstrap and agent-skills-kit, listed in `guides/index.json`.
+- [x] Each guide follows one example (`guides/examples/shop`), whose tests pass.
+- [x] Commands, output and screenshots come from a real run. No personal data in a screenshot.
+- [x] The harness guide states the cost and the result of the eval.
+- [x] `--check` fails on a missing guide, bad slug, bad date, broken relative link, missing alt text or
       wrong image size, and on a stale README. `--links` covers the links in the guides.
-- [ ] `resources.json` keeps its shape.
+- [x] `resources.json` keeps its shape.
 
 ## Phase completion criteria
 Every feature above is `COMPLETE` with evidence, and `sh .harness/scripts/verify.sh` is green.

@@ -6,7 +6,7 @@ out-of-scope temptation (scope-guard) also lands here until it becomes a real RO
 ## Open
 ```
 (id | opened | feature | description | what would unblock it)
---- none ---
+B002 | 2026-12-30 | F005 | The link check in `scripts/build_readme.py` rejects valid `mailto:` links, targets with parentheses and links shown as code; misses reference links and `<a b.md>`; reports a broken image twice. No guide uses these today | a small fix, when a guide needs one
 ```
 
 ## Resolved

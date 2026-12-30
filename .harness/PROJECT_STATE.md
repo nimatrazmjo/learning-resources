@@ -5,13 +5,13 @@
 
 ## Where we are
 - **Phase**: Phase 02 — First picks
-- **Active feature**: F005 — Step-by-step guides (IN REVIEW)
-- **Overall progress**: 3 / 5 features COMPLETE (60%), all of them adopted, not built under the loop
+- **Active feature**: F004 — Add the first picks (NOT STARTED)
+- **Overall progress**: 4 / 5 features COMPLETE (80%), all of them adopted, not built under the loop
 
 ## Last verified
 - **Date**: 2026-12-30
 - **Checks**: Test (full suite) ok; every other row skipped (n/a). `--links` ok
-- **Git**: branch `feat/F005`
+- **Git**: branch `main`
 
 ## Open blockers
 None.

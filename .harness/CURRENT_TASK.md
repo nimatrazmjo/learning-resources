@@ -1,12 +1,13 @@
 # CURRENT TASK
 
-**Feature**: F005 — Step-by-step guides
+**Feature**: F004 — Add the first picks
 **Phase**: 02 — First picks
 **Depends on**: F001
-**Status**: IN REVIEW
+**Status**: NOT STARTED
 
 ## Exact next step
-Review and merge the `feat/F005` pull request. Do this before nimat.dev F008. Then F004: ask Nimat for the first picks.
+Ask Nimat for the first picks and the reason for each. Add them to `resources` in `resources.json`, run
+`python3 scripts/build_readme.py`, then `--check` and `--links`.
 
 ## Acceptance
 The feature's section in `phases/PHASE-02-NEXT.md`, mapped to checks in the signed
