@@ -10,6 +10,7 @@ until the previous phase's completion criteria pass.
 ### In scope (current phase only)
 - F005 — Step-by-step guides (cross-repo: nimat.dev F008 renders them)
 - F004 — Add the first picks
+- F006 — Topics for AI, DevOps and learning (cross-repo: nimat.dev F010 shows the scope lines)
 
 ### Off-limits until their phase (do NOT build now)
 - Changes to the shape of `resources.json`: nimat.dev depends on it, so that is a cross-repo feature.

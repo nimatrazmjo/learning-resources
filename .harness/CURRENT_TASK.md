@@ -1,13 +1,12 @@
 # CURRENT TASK
 
-**Feature**: F004 — Add the first picks
+**Feature**: F006 — Topics for AI, DevOps and learning
 **Phase**: 02 — First picks
 **Depends on**: F001
-**Status**: NOT STARTED
+**Status**: IN REVIEW
 
 ## Exact next step
-Ask Nimat for the first picks and the reason for each. Add them to `resources` in `resources.json`, run
-`python3 scripts/build_readme.py`, then `--check` and `--links`.
+Get the independent review and Nimat's yes, then merge. After that nimat.dev F010 can merge, and F004 (the first picks) is next.
 
 ## Acceptance
 The feature's section in `phases/PHASE-02-NEXT.md`, mapped to checks in the signed

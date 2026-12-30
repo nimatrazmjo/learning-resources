@@ -1,10 +1,9 @@
 {
   "lastReviewed": "2026-12-25",
   "topics": [
-    { "id": "ai-engineering", "title": "AI engineering" },
-    { "id": "devops-kubernetes", "title": "DevOps & Kubernetes" },
-    { "id": "azure-aws", "title": "Azure & AWS" },
-    { "id": "full-stack", "title": "Full stack" }
+    { "id": "ai-engineering", "title": "AI engineering", "scope": "Agents, evaluation and the models under them." },
+    { "id": "devops-cloud", "title": "DevOps and cloud", "scope": "Kubernetes, cloud, pipelines and keeping them running." },
+    { "id": "how-to-learn", "title": "How to learn", "scope": "How to study, practise and remember." }
   ],
   "resources": []
 }

@@ -5,8 +5,8 @@
 
 ## Where we are
 - **Phase**: Phase 02 — First picks
-- **Active feature**: F004 — Add the first picks (NOT STARTED)
-- **Overall progress**: 4 / 5 features COMPLETE (80%), all of them adopted, not built under the loop
+- **Active feature**: F006 — Topics for AI, DevOps and learning (IN REVIEW)
+- **Overall progress**: 4 / 6 features COMPLETE (67%), all of them adopted, not built under the loop
 
 ## Last verified
 - **Date**: 2026-12-30
