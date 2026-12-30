@@ -15,9 +15,8 @@ body:
       label: Topic
       options:
         - AI engineering
-        - DevOps & Kubernetes
-        - Azure & AWS
-        - Full stack
+        - DevOps and cloud
+        - How to learn
     validations:
       required: true
   - type: textarea

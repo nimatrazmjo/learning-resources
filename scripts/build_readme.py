@@ -15,9 +15,10 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+LEVELS = ("beginner", "intermediate", "advanced")  # easiest first
 ENUMS = {
     "type": {"course", "book", "docs", "repo", "article", "tool", "certification"},
-    "level": {"beginner", "intermediate", "advanced"},
+    "level": set(LEVELS),
     "cost": {"free", "paid", "mixed"},
 }
 TEXT = ("id", "title", "url", "author", "topic", "type", "level", "cost", "why")
@@ -36,7 +37,11 @@ def validate(data):
         datetime.date.fromisoformat(data["lastReviewed"])
     except (KeyError, TypeError, ValueError):
         errors.append("lastReviewed must be YYYY-MM-DD")
-    topics = [t["id"] for t in data["topics"]]
+    topics = [t.get("id") for t in data["topics"]]
+    for i, t in enumerate(data["topics"]):
+        for field in ("id", "title", "scope"):
+            if not isinstance(t.get(field), str) or not t[field].strip():
+                errors.append(f"topic {t.get('id') or f'#{i + 1}'}: missing {field}")
     if len(topics) != len(set(topics)):
         errors.append("duplicate topic id")
     ids, urls = set(), set()
@@ -120,7 +125,8 @@ def render(data, guides):
     out = [
         "# Learning resources",
         "",
-        "Courses, books, docs and repos that helped me learn, with a note on why.",
+        "AI, DevOps, and how to learn them: guides to tools I built, and the courses, books and docs that helped me, "
+        "with a note on why.",
         "",
         "Browse them at [nimat.dev/resources](https://nimat.dev/resources).",
         "",
@@ -130,9 +136,9 @@ def render(data, guides):
         "(https://github.com/nimatrazmjo/learning-resources/issues/new?template=suggest-resource.yml). "
         "I add it once it has helped me too.",
         "",
-        f"Last reviewed: {data['lastReviewed']}"
+        f"Last reviewed: {data['lastReviewed']}. Easiest first in each topic."
         if data["resources"]
-        else "I'm choosing the first picks now.",
+        else "I'm choosing the first picks now, in AI engineering, DevOps and how to learn.",
     ]
     if guides:
         out += ["", "## My guides", "", "Step-by-step guides to tools I built, with one example you can follow along.", ""]
@@ -145,7 +151,8 @@ def render(data, guides):
         items = [r for r in data["resources"] if r["topic"] == topic["id"]]
         if not items:
             continue
-        out += ["", f"## {topic['title']}", ""]
+        items.sort(key=lambda r: LEVELS.index(r["level"]))
+        out += ["", f"## {topic['title']}", "", topic["scope"], ""]
         for r in items:
             out.append(
                 f"- [**{r['title']}**]({r['url']}) by {r['author']} "
