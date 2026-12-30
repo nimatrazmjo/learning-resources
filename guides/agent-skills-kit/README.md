@@ -65,6 +65,8 @@ For this guide, install these five:
 npx skills add nimatrazmjo/agent-skills-kit -a claude-code --skill dev-workflow testing debugging kit-review typescript
 ```
 
+If it asks for the installation scope, choose **Project**.
+
 They are now in `.claude/skills/`. A skill is text that your agent will follow, so read it before you trust it. Then commit:
 
 ```bash

@@ -26,7 +26,8 @@ GUIDES = ROOT / "guides"
 GUIDE_TEXT = ("slug", "title", "description", "repo", "updated")
 IMAGE_SIZE = (1600, 1000)  # nimat.dev reserves this space while an image loads
 FENCE = re.compile(r"^(`{3,}).*?^\1`*[ \t]*$", re.M | re.S)
-LINK = re.compile(r"(!?)\[([^\]]*)\]\(([^)\s]+)\)")
+# A lookahead, so that an image inside a link counts too. The text may hold one level of brackets.
+LINK = re.compile(r"(?=(!?)\[((?:[^\[\]]|\[[^\[\]]*\])*)\]\(\s*<?([^)\s>]+)>?(?:\s+[\"'(][^)]*)?\s*\))")
 
 
 def validate(data):
@@ -180,7 +181,10 @@ def check_link(url):
 
 def main():
     data = json.loads((ROOT / "resources.json").read_text(encoding="utf-8"))
-    guides = json.loads((GUIDES / "index.json").read_text(encoding="utf-8"))["guides"]
+    index = json.loads((GUIDES / "index.json").read_text(encoding="utf-8"))
+    guides = index.get("guides") if isinstance(index, dict) else None
+    if not isinstance(guides, list) or not all(isinstance(g, dict) for g in guides):
+        sys.exit("guides/index.json must hold a list of objects under guides")
     errors = validate(data) + validate_guides(guides)
     if errors:
         sys.exit("\n".join(errors))

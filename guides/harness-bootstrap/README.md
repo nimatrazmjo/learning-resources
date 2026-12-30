@@ -26,7 +26,7 @@ The agent without the harness passed everything, so this test had no room to sho
 You need:
 
 - git, `python3`, `bash` and `jq`
-- Node.js 22.18 or newer
+- Node.js 22.20 or newer
 - [Claude Code](https://code.claude.com/docs/en/overview), signed in. The harness also works with other agents, but the `/` commands below are for Claude Code.
 
 My whole run cost about $1.09 on the CLI's own estimate.
@@ -50,6 +50,8 @@ All 4 tests pass. The shop has one function, `checkout`, which adds up a cart in
 ```bash
 npx skills add nimatrazmjo/harness-bootstrap -a claude-code
 ```
+
+If it asks for the installation scope, choose **Project**.
 
 This gives your agent the setup instructions. It doesn't set anything up yet: there is still no `.harness/` folder.
 
@@ -137,7 +139,7 @@ Now build it:
 
 The agent does this in order:
 
-1. It writes a short contract: what "done" means and which tests prove it. Read it, then approve it.
+1. It writes a short contract: what "done" means and which tests prove it. Read it, then approve it. (I had approved the choices in advance, so my run went straight on.)
 2. It writes the code and the tests on a branch, `feat/F003`.
 3. It starts a second agent, the Checker, which hasn't seen the first agent's reasoning. The Checker runs the tests itself and gives six scores.
 
